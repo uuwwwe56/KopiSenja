@@ -1,0 +1,155 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 1.5rem 0;
+
+  /* Home: sedikit transparan supaya menyatu dengan hero,
+     tapi tetap memberikan kontras untuk navbar */
+  background-color: rgba(48, 30, 25, 0.72);
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  transition:
+    background-color var(--transition-base),
+    box-shadow var(--transition-base),
+    padding var(--transition-base);
+}
+
+.navbar--scrolled {
+  background-color: var(--color-cream-light);
+  box-shadow: var(--shadow-soft);
+  padding: 1rem 0;
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.navbar__logo {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+
+  /* Saat Home */
+  color: var(--color-cream-light);
+
+  transition: color var(--transition-base);
+}
+
+/* Saat scroll */
+.navbar--scrolled .navbar__logo {
+  color: var(--color-brown-dark);
+}
+
+/* =========================
+   DESKTOP MENU
+========================= */
+
+.navbar__links--desktop {
+  display: flex;
+  gap: 2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.navbar__links--desktop a {
+  position: relative;
+
+  /* Saat Home */
+  color: var(--color-cream-light);
+
+  transition: color var(--transition-base);
+}
+
+/* Hover */
+.navbar__links--desktop a:hover {
+  color: var(--color-gold);
+}
+
+/* Saat scroll */
+.navbar--scrolled .navbar__links--desktop a {
+  color: var(--color-brown-dark);
+}
+
+.navbar--scrolled .navbar__links--desktop a:hover {
+  color: var(--color-gold);
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.navbar__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+}
+
+.navbar__hamburger span {
+  width: 24px;
+  height: 2px;
+
+  /* Home */
+  background-color: var(--color-cream-light);
+
+  transition: background-color var(--transition-base);
+}
+
+/* Scroll */
+.navbar--scrolled .navbar__hamburger span {
+  background-color: var(--color-brown-dark);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+.navbar__links--mobile {
+  display: none;
+}
+
+/* ===== Responsive: tablet & mobile ===== */
+
+@media (max-width: 860px) {
+  .navbar__links--desktop,
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  .navbar__links--mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.75rem;
+
+    background-color: var(--color-brown-dark);
+    color: var(--color-cream-light);
+
+    padding: 3rem 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  .navbar__links--mobile a {
+    color: var(--color-cream-light);
+    transition: color var(--transition-base);
+  }
+
+  .navbar__links--mobile a:hover {
+    color: var(--color-gold);
+  }
+}

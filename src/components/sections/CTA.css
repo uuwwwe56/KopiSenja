@@ -1,0 +1,39 @@
+.cta {
+  background: linear-gradient(135deg, #3e2723, #2a1a16);
+  color: var(--color-cream-light);
+  padding: 6.5rem 0;
+  text-align: center;
+}
+
+.cta__content {
+  max-width: 640px;
+}
+
+.cta__title {
+  color: var(--color-cream-light);
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+  margin-bottom: 0.75rem;
+}
+
+.cta__subtitle {
+  color: rgba(255, 248, 240, 0.85);
+  margin-bottom: 2.2rem;
+}
+
+.cta__actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 560px) {
+  .cta {
+    padding: 4.5rem 0;
+  }
+
+  .cta__actions {
+    flex-direction: column;
+    align-items: center;
+  }
+}

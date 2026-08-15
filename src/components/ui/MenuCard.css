@@ -1,0 +1,63 @@
+.menu-card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(62, 39, 35, 0.14);
+}
+
+.menu-card__image-wrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.menu-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.menu-card:hover .menu-card__image {
+  transform: scale(1.06);
+}
+
+.menu-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: var(--color-gold);
+  color: var(--color-brown-dark);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+}
+
+.menu-card__body {
+  padding: 1.2rem 1.4rem 1.5rem;
+}
+
+.menu-card__name {
+  font-size: 1.15rem;
+  margin-bottom: 0.35rem;
+}
+
+.menu-card__desc {
+  font-size: 0.9rem;
+  color: var(--color-brown-medium);
+  margin-bottom: 0.75rem;
+}
+
+.menu-card__price {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-brown-dark);
+}

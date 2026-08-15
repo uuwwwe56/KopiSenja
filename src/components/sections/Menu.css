@@ -1,0 +1,31 @@
+.menu {
+  padding: var(--section-padding-desktop);
+  background-color: var(--color-cream);
+}
+
+.menu__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+  margin-top: 3rem;
+}
+
+.menu__more {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+@media (max-width: 860px) {
+  .menu__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .menu__grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    margin-inline: auto;
+    margin-top: 2.5rem;
+  }
+}

@@ -1,0 +1,33 @@
+/*
+  variables.css
+  --------------
+  Semua "token desain" (warna, font, jarak) KOPI SENJA disimpan di sini.
+  Tujuannya: kalau suatu saat mau ganti warna/font, cukup ubah di 1 tempat ini,
+  tidak perlu bongkar tiap komponen.
+*/
+
+:root {
+  /* ===== Warna ===== */
+  --color-brown-dark: #3e2723;     /* navbar, footer, heading */
+  --color-brown-medium: #8d6e63;   /* border, hover, ikon */
+  --color-cream: #f5ebdd;          /* background section */
+  --color-cream-light: #fff8f0;    /* background card / alternating section */
+  --color-black: #1c1c1c;          /* teks body */
+  --color-gold: #c99a5b;           /* aksen tombol & highlight */
+  --color-white: #ffffff;
+
+  /* ===== Font ===== */
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Poppins", "Segoe UI", sans-serif;
+
+  /* ===== Spacing ===== */
+  --section-padding-desktop: 6rem 0;
+  --section-padding-mobile: 3rem 0;
+  --container-max-width: 1200px;
+
+  /* ===== Lainnya ===== */
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 10px 30px rgba(62, 39, 35, 0.08);
+  --transition-base: 0.35s ease;
+}
